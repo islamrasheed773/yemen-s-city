@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(to bottom right, #8b1e1e, #d68b00);
+  color: white;
+  background-repeat: no-repeat;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px;
+}
+nav .logo {
+  font-size: 30px;
+  text-transform: uppercase;
+}
+nav ul {
+  list-style-type: none;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+nav ul li {
+  margin-right: 30px;
+}
+nav ul li a {
+  padding: 6px 15px;
+  border-radius: 20px;
+}
+nav ul li a:hover,
+.active {
+  background: #fff;
+  color: #8b4513;
+}
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+.hero h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+section{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 20px;
+  gap: 30px;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 20px;
+}
+.btn{
+ background-color: #d68b00; 
+  
+}
+#wowslider-container0{
+  padding: 15px;
+  border-radius: 15px;
+}
+
+#wowslider-container0 img{
+width: 300px;
+height: 400px;
+background-position: center;
+border-radius: 15px;
+}
+
+.text p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+section:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+  background-color: rgba(255, 255, 255, 0.25);
+  border-radius: none;
+  
+  }
+  footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 14px;
+      background: rgba(0,0,0,0.6);
+      border-top: 1px solid rgba(255,255,255,0.2);
+    }
+     .contact-container h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      margin: 15px 0;
+      font-size: 18px;
+    }
+    .fa-solid {
+      color:rgb(2, 150, 2);
+    }
+    .fa-brands{
+      color: blue;
+    }
+    .contact-item1 i{
+      color: #fff;
+      background-color: red;
+      border-radius: 2px;
+     
+    }
+    
